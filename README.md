@@ -1,8 +1,6 @@
 # pujm2026
 
-Code and derived data for the paper
-
-> M. A. Rasheed, *Stability and Perturbation Bounds for Generalized Conformable Fractional Mask Operators with Application to Feature Extraction in H&E Histopathology Images* (2026, manuscript under review).
+Code and derived data for a journal manuscript that is under double-blind review. The full reference will be added here once the paper is published.
 
 The repository holds everything needed to repeat the numerical checks and the image experiments: the mask implementation, the data preparation, the evaluation pipeline, the patient-wise fold assignments, the estimated stain matrices and the outputs of the run reported in the paper. The histology images themselves are not included (see [Data](#data)).
 
