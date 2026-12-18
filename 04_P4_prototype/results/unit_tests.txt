@@ -1,0 +1,22 @@
+rootdir: /home/claude/pm/04_P4_prototype
+plugins: platformdirs-4.13.3, anyio-4.15.1
+collecting ... collected 16 items
+
+test_fracmask.py::test_F3_zero_sum_and_l1[1] PASSED                      [  6%]
+test_fracmask.py::test_F3_zero_sum_and_l1[2] PASSED                      [ 12%]
+test_fracmask.py::test_F3_zero_sum_and_l1[3] PASSED                      [ 18%]
+test_fracmask.py::test_F3_zero_sum_and_l1[5] PASSED                      [ 25%]
+test_fracmask.py::test_F3_zero_sum_and_l1[8] PASSED                      [ 31%]
+test_fracmask.py::test_F3_zero_sum_and_l1[12] PASSED                     [ 37%]
+test_fracmask.py::test_F3_general_h PASSED                               [ 43%]
+test_fracmask.py::test_T1_linf_norm_attained PASSED                      [ 50%]
+test_fracmask.py::test_T2b_noise_gain PASSED                             [ 56%]
+test_fracmask.py::test_T5_affine_invariance[False] PASSED                [ 62%]
+test_fracmask.py::test_T5_affine_invariance[True] PASSED                 [ 68%]
+test_fracmask.py::test_two_sided_properties PASSED                       [ 75%]
+test_fracmask.py::test_features_scale_invariant PASSED                   [ 81%]
+test_fracmask.py::test_dmask_dalpha_matches_finite_difference PASSED     [ 87%]
+test_fracmask.py::test_stain_roundtrip_exact_od PASSED                   [ 93%]
+test_fracmask.py::test_macenko_recovers_reference_vectors PASSED         [100%]
+
+============================== 16 passed in 0.71s ==============================

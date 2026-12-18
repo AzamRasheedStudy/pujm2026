@@ -1,0 +1,36 @@
+{
+  "seed": 2026,
+  "started": "2026-12-18 04:00:11",
+  "breakhis": {
+    "root": "..\\data\\BreaKHis_v1",
+    "images": 7909,
+    "patients": 81,
+    "checks_pass": 18,
+    "checks_total": 25,
+    "seconds": 414.1
+  },
+  "pcam_decompressed": [
+    "camelyonpatch_level_2_split_test_x.h5",
+    "camelyonpatch_level_2_split_test_y.h5",
+    "camelyonpatch_level_2_split_train_x.h5",
+    "camelyonpatch_level_2_split_train_y.h5",
+    "camelyonpatch_level_2_split_valid_x.h5",
+    "camelyonpatch_level_2_split_valid_y.h5"
+  ],
+  "pcam": {
+    "root": "..\\data\\pcam",
+    "checksums_ok": 3,
+    "slide_overlap": {
+      "available": true,
+      "train_valid": 0,
+      "train_test": 0,
+      "valid_test": 0
+    },
+    "subset_sizes": {
+      "train": 20000,
+      "test": 8000,
+      "valid": 4000
+    },
+    "seconds": 122.8
+  }
+}

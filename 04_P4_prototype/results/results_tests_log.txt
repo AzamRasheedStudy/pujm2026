@@ -1,0 +1,70 @@
+     variant  lam  mean_shift  max_abs_shift  max_excess
+0  one-sided  0.0       0.500          0.750       0.000
+1  one-sided  1.0       0.659          1.117       0.628
+2  one-sided  2.0       0.739          1.472       0.972
+3  two-sided  0.0       0.000          0.250      -0.427
+4  two-sided  1.0       0.000          0.250      -0.427
+5  two-sided  2.0      -0.000          0.250      -0.427
+                            eps   delta11  ...  lhs_over_middle  lhs_over_final
+error_in    theta_deg                      ...                                 
+eosin       2          0.077438  0.000000  ...         0.913738    2.973241e-02
+            5          0.209960  0.000000  ...         0.909711    1.874603e-02
+            10         0.489443  0.000000  ...         0.903006    5.798638e-04
+hematoxylin 2          0.077438  0.043443  ...              NaN    7.973960e-16
+            5          0.209960  0.110776  ...              NaN    2.198717e-16
+            10         0.489443  0.228320  ...              NaN    3.674003e-18
+
+[6 rows x 7 columns]
+c
+0.8     0.000000
+1.2    33.811239
+Name: clipped_pct, dtype: float64
+mask                          data            pipeline                   perturbation  Centre-projected GL  Plain GL (no zero sum)  Proposed (one-sided)  Proposed (two-sided)  Pure conformable (lam=0)   Sobel
+0          IHC proxy (real tissue)  Fixed stain matrix    Brightness x0.8 (OD offset)               0.0098                  0.1493                0.0122                0.0040                    0.0082  0.0028
+1          IHC proxy (real tissue)  Fixed stain matrix  Brightness x0.8 (camera gain)               0.0118                  0.1475                0.0123                0.0045                    0.0096  0.0035
+2          IHC proxy (real tissue)  Fixed stain matrix    Brightness x1.2 (OD offset)               0.0453                  0.1244                0.0487                0.0422                    0.0468  0.0529
+3          IHC proxy (real tissue)  Fixed stain matrix  Brightness x1.2 (camera gain)               0.0455                  0.1237                0.0489                0.0431                    0.0474  0.0542
+4          IHC proxy (real tissue)  Fixed stain matrix          E colour error 10 deg               0.1352                  0.1950                0.1577                0.2392                    0.1167  0.2115
+5          IHC proxy (real tissue)  Fixed stain matrix           E colour error 5 deg               0.1198                  0.1573                0.1261                0.1526                    0.1113  0.1429
+6          IHC proxy (real tissue)  Fixed stain matrix          H colour error 10 deg               0.0186                  0.0117                0.0177                0.0060                    0.0154  0.0041
+7          IHC proxy (real tissue)  Fixed stain matrix           H colour error 5 deg               0.0121                  0.0072                0.0075                0.0027                    0.0081  0.0040
+8          IHC proxy (real tissue)  Fixed stain matrix               H intensity x0.7               0.0156                  0.0098                0.0138                0.0053                    0.0145  0.0026
+9          IHC proxy (real tissue)  Fixed stain matrix               H intensity x1.3               0.0058                  0.0041                0.0039                0.0023                    0.0022  0.0016
+10         IHC proxy (real tissue)   Macenko per image    Brightness x0.8 (OD offset)               0.1347                  0.1967                0.1264                0.1129                    0.1385  0.1347
+11         IHC proxy (real tissue)   Macenko per image  Brightness x0.8 (camera gain)               0.1340                  0.1965                0.1219                0.1123                    0.1364  0.1321
+12         IHC proxy (real tissue)   Macenko per image    Brightness x1.2 (OD offset)               0.0737                  0.1301                0.0737                0.0862                    0.0736  0.0821
+13         IHC proxy (real tissue)   Macenko per image  Brightness x1.2 (camera gain)               0.0737                  0.1299                0.0747                0.0877                    0.0770  0.0832
+14         IHC proxy (real tissue)   Macenko per image          E colour error 10 deg               0.0267                  0.0337                0.0292                0.0224                    0.0296  0.0203
+15         IHC proxy (real tissue)   Macenko per image           E colour error 5 deg               0.0128                  0.0155                0.0136                0.0131                    0.0141  0.0088
+16         IHC proxy (real tissue)   Macenko per image          H colour error 10 deg               0.0128                  0.0141                0.0190                0.0046                    0.0174  0.0052
+17         IHC proxy (real tissue)   Macenko per image           H colour error 5 deg               0.0089                  0.0074                0.0094                0.0031                    0.0078  0.0037
+18         IHC proxy (real tissue)   Macenko per image               H intensity x0.7               0.0148                  0.0147                0.0165                0.0066                    0.0173  0.0060
+19         IHC proxy (real tissue)   Macenko per image               H intensity x1.3               0.0031                  0.0049                0.0049                0.0040                    0.0052  0.0052
+20      Synthetic H&E, exact model  Fixed stain matrix    Brightness x0.8 (OD offset)               0.0000                  0.0628                0.0000                0.0000                    0.0000  0.0000
+21      Synthetic H&E, exact model  Fixed stain matrix    Brightness x1.2 (OD offset)               0.0000                  0.0608                0.0000                0.0000                    0.0000  0.0000
+22      Synthetic H&E, exact model  Fixed stain matrix          E colour error 10 deg               0.0607                  0.1345                0.0559                0.0587                    0.0672  0.0627
+23      Synthetic H&E, exact model  Fixed stain matrix           E colour error 5 deg               0.0317                  0.0809                0.0240                0.0200                    0.0376  0.0251
+24      Synthetic H&E, exact model  Fixed stain matrix          H colour error 10 deg               0.0000                  0.0000                0.0000                0.0000                    0.0000  0.0000
+25      Synthetic H&E, exact model  Fixed stain matrix           H colour error 5 deg               0.0000                  0.0000                0.0000                0.0000                    0.0000  0.0000
+26      Synthetic H&E, exact model  Fixed stain matrix               H intensity x0.7               0.0000                  0.0000                0.0000                0.0000                    0.0000  0.0000
+27      Synthetic H&E, exact model  Fixed stain matrix               H intensity x1.3               0.0000                  0.0000                0.0000                0.0000                    0.0000  0.0000
+28    Synthetic H&E, noise + 8-bit  Fixed stain matrix    Brightness x0.8 (OD offset)               0.0018                  0.0349                0.0010                0.0008                    0.0017  0.0007
+29    Synthetic H&E, noise + 8-bit  Fixed stain matrix  Brightness x0.8 (camera gain)               0.0020                  0.0345                0.0013                0.0012                    0.0022  0.0007
+30    Synthetic H&E, noise + 8-bit  Fixed stain matrix    Brightness x1.2 (OD offset)               0.0501                  0.0476                0.0456                0.0275                    0.0566  0.0242
+31    Synthetic H&E, noise + 8-bit  Fixed stain matrix  Brightness x1.2 (camera gain)               0.0499                  0.0477                0.0446                0.0271                    0.0558  0.0239
+32    Synthetic H&E, noise + 8-bit  Fixed stain matrix          E colour error 10 deg               0.0667                  0.0294                0.0423                0.0304                    0.0834  0.0444
+33    Synthetic H&E, noise + 8-bit  Fixed stain matrix           E colour error 5 deg               0.0387                  0.0214                0.0243                0.0165                    0.0489  0.0229
+34    Synthetic H&E, noise + 8-bit  Fixed stain matrix          H colour error 10 deg               0.0772                  0.0466                0.0597                0.0295                    0.0931  0.0247
+35    Synthetic H&E, noise + 8-bit  Fixed stain matrix           H colour error 5 deg               0.0310                  0.0190                0.0229                0.0132                    0.0366  0.0105
+36    Synthetic H&E, noise + 8-bit  Fixed stain matrix               H intensity x0.7               0.1188                  0.0674                0.0916                0.0405                    0.1426  0.0348
+37    Synthetic H&E, noise + 8-bit  Fixed stain matrix               H intensity x1.3               0.0473                  0.0346                0.0389                0.0240                    0.0562  0.0183
+38    Synthetic H&E, noise + 8-bit   Macenko per image    Brightness x0.8 (OD offset)               0.0994                  0.3465                0.0819                0.0481                    0.1060  0.0461
+39    Synthetic H&E, noise + 8-bit   Macenko per image  Brightness x0.8 (camera gain)               0.1003                  0.3464                0.0828                0.0485                    0.1072  0.0462
+40    Synthetic H&E, noise + 8-bit   Macenko per image    Brightness x1.2 (OD offset)               0.3208                  0.3440                0.3192                0.1767                    0.3066  0.1460
+41    Synthetic H&E, noise + 8-bit   Macenko per image  Brightness x1.2 (camera gain)               0.3212                  0.3446                0.3202                0.1771                    0.3067  0.1461
+42    Synthetic H&E, noise + 8-bit   Macenko per image          E colour error 10 deg               0.1608                  0.0719                0.1209                0.0336                    0.1848  0.0314
+43    Synthetic H&E, noise + 8-bit   Macenko per image           E colour error 5 deg               0.0773                  0.0362                0.0591                0.0178                    0.0882  0.0169
+44    Synthetic H&E, noise + 8-bit   Macenko per image          H colour error 10 deg               0.1033                  0.3676                0.0854                0.0433                    0.1217  0.0379
+45    Synthetic H&E, noise + 8-bit   Macenko per image           H colour error 5 deg               0.0385                  0.1477                0.0329                0.0191                    0.0459  0.0168
+46    Synthetic H&E, noise + 8-bit   Macenko per image               H intensity x0.7               0.2176                  0.4747                0.2446                0.1689                    0.1897  0.1404
+47    Synthetic H&E, noise + 8-bit   Macenko per image               H intensity x1.3               0.0434                  0.1988                0.0444                0.0370                    0.0421  0.0340

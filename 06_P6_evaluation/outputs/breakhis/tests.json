@@ -1,0 +1,56 @@
+{
+  "svm": {
+    "blocks": 20,
+    "families": [
+      "backward",
+      "centre_gl",
+      "cf",
+      "gabor",
+      "plain_gl",
+      "proposed1",
+      "proposed2",
+      "proposed2_gray",
+      "sobel"
+    ],
+    "friedman_stat": 44.16000000000008,
+    "friedman_p": 5.306928813937263e-07,
+    "mean_ranks": {
+      "sobel": 3.1,
+      "gabor": 3.6,
+      "proposed2": 3.95,
+      "plain_gl": 4.3,
+      "cf": 4.85,
+      "proposed2_gray": 5.15,
+      "backward": 6.0,
+      "proposed1": 6.75,
+      "centre_gl": 7.3
+    }
+  },
+  "rf": {
+    "blocks": 20,
+    "families": [
+      "backward",
+      "centre_gl",
+      "cf",
+      "gabor",
+      "plain_gl",
+      "proposed1",
+      "proposed2",
+      "proposed2_gray",
+      "sobel"
+    ],
+    "friedman_stat": 54.42666666666673,
+    "friedman_p": 5.705368581358611e-09,
+    "mean_ranks": {
+      "sobel": 3.35,
+      "gabor": 3.6,
+      "plain_gl": 3.75,
+      "proposed2_gray": 4.1,
+      "cf": 4.4,
+      "proposed2": 4.7,
+      "proposed1": 6.55,
+      "backward": 7.0,
+      "centre_gl": 7.55
+    }
+  }
+}

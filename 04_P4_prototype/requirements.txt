@@ -1,0 +1,9 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.9
+scikit-image>=0.24
+openpyxl>=3.1
+pytest>=8.0
+# Versions used for the P4 run (3 December 2026): numpy 2.5.3, scipy 1.18.1, pandas 3.0.5,
+# matplotlib 3.11.2, scikit-image 0.26.0, openpyxl 3.1.5, pytest 9.1.1

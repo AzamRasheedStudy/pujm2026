@@ -1,0 +1,100 @@
+{
+  "edge": [
+    {
+      "variant": "one-sided",
+      "lam": 0.0,
+      "mean_shift": 0.5,
+      "max_abs_shift": 0.75,
+      "max_excess": 0.0
+    },
+    {
+      "variant": "one-sided",
+      "lam": 1.0,
+      "mean_shift": 0.6593,
+      "max_abs_shift": 1.1169,
+      "max_excess": 0.6283
+    },
+    {
+      "variant": "one-sided",
+      "lam": 2.0,
+      "mean_shift": 0.739,
+      "max_abs_shift": 1.4717,
+      "max_excess": 0.9717
+    },
+    {
+      "variant": "two-sided",
+      "lam": 0.0,
+      "mean_shift": 0.0,
+      "max_abs_shift": 0.25,
+      "max_excess": -0.4269
+    },
+    {
+      "variant": "two-sided",
+      "lam": 1.0,
+      "mean_shift": 0.0,
+      "max_abs_shift": 0.25,
+      "max_excess": -0.4272
+    },
+    {
+      "variant": "two-sided",
+      "lam": 2.0,
+      "mean_shift": -0.0,
+      "max_abs_shift": 0.25,
+      "max_excess": -0.4275
+    }
+  ],
+  "T4_identity_err_max": 8.881784197001252e-16,
+  "T4_H_error_lhs_max": 6.15273433946336e-14,
+  "T4_E_error_lhs_over_middle_max": 0.9137378761106733,
+  "T4_E_error_lhs_over_final_max": 0.029732407109553417,
+  "T4_eps_mean": [
+    {
+      "error_in": "eosin",
+      "theta_deg": 2,
+      "eps": 0.0774
+    },
+    {
+      "error_in": "eosin",
+      "theta_deg": 5,
+      "eps": 0.21
+    },
+    {
+      "error_in": "eosin",
+      "theta_deg": 10,
+      "eps": 0.4894
+    },
+    {
+      "error_in": "hematoxylin",
+      "theta_deg": 2,
+      "eps": 0.0774
+    },
+    {
+      "error_in": "hematoxylin",
+      "theta_deg": 5,
+      "eps": 0.21
+    },
+    {
+      "error_in": "hematoxylin",
+      "theta_deg": 10,
+      "eps": 0.4894
+    }
+  ],
+  "clipped_pct_mean": {
+    "0.8": 0.0,
+    "1.2": 33.811
+  },
+  "V_ihc": [
+    [
+      0.6181,
+      0.2791
+    ],
+    [
+      0.6502,
+      0.4969
+    ],
+    [
+      0.4418,
+      0.8217
+    ]
+  ]
+}

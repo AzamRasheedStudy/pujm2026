@@ -1,0 +1,4 @@
+split,n,expected,count_ok,x_shape,x_dtype,positive_share,n_slides
+train,262144,262144,True,"(262144, 96, 96, 3)",uint8,0.5,216
+valid,32768,32768,True,"(32768, 96, 96, 3)",uint8,0.4995,54
+test,32768,32768,True,"(32768, 96, 96, 3)",uint8,0.4998,129

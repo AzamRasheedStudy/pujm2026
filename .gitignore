@@ -1,0 +1,13 @@
+# datasets (download them as described in 05_P5_data/DOWNLOAD.md)
+data/
+# rebuilt by p6_run.py extract / robust
+06_P6_evaluation/features/*/chunk_*.npz
+06_P6_evaluation/outputs/breakhis/robust_features.csv
+06_P6_evaluation/outputs/pcam/robust_features.csv
+# run markers and Python caches
+*.lock
+*.ok
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

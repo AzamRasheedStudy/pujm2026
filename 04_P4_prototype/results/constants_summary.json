@@ -1,0 +1,12 @@
+{
+  "zero_sum_max": 4.440892098500626e-16,
+  "l1_closed_form_max_err": 3.552713678800501e-15,
+  "sup_over_l1_min": 0.7698098887458455,
+  "sup_over_l1_max": 1.0,
+  "two_sided_l1_over_l1": 0.5000000000000002,
+  "T3_worst_ratio": 1.0000000000001417,
+  "lambda0_shape_rate_max": 0.0,
+  "step_rel_min": 0.062133493455961177,
+  "step_shape_min_lam_pos": 0.15747410286920246,
+  "alpha_step_chosen": 0.05
+}

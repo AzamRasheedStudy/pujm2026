@@ -1,0 +1,26 @@
+check,expected,found,status,note
+Total images,7909,7909,PASS,
+Benign images,2480,2480,PASS,
+Malignant images,5429,5429,PASS,
+Patients,82,81,CHECK,
+Benign patients,24,24,PASS,
+Malignant patients,58,57,CHECK,
+40X benign / malignant,625 / 1370,625 / 1370,PASS,Published 40X benign count is 625 in the paper and 652 on the UFPR page
+100X benign / malignant,644 / 1437,644 / 1437,PASS,
+200X benign / malignant,623 / 1390,623 / 1390,PASS,
+400X benign / malignant,588 / 1232,588 / 1232,PASS,
+Patients with type A (adenosis),4,4,PASS,
+Patients with type F (fibroadenoma),10,10,PASS,
+Patients with type PT (phyllodes tumor),7,3,CHECK,
+Patients with type TA (tubular adenoma),3,7,CHECK,
+Patients with type DC (ductal carcinoma),38,38,PASS,
+Patients with type LC (lobular carcinoma),5,4,CHECK,
+Patients with type MC (mucinous carcinoma),9,9,PASS,
+Patients with type PC (papillary carcinoma),6,6,PASS,
+Patients with more than one class label,0,0,PASS,
+Patients with more than one tumour type,0,1,CHECK,"Grouping is by patient id, so such patients still stay in one fold"
+Images of size 700 x 460,7909,7835,CHECK,Other sizes: 700x456: 74
+Images not RGB,0,0,PASS,
+Unparsed PNG files,0,0,PASS,
+Byte-identical duplicate images,0,0,PASS,
+Duplicates shared across patients,0,0,PASS,
